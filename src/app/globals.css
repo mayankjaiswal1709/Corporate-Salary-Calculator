@@ -24,3 +24,54 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Custom dropdown styling */
+select {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+select option {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+/* Ensure dropdown text is black */
+select:focus {
+  color: #000000 !important;
+}
+
+select option:checked {
+  color: #000000 !important;
+  background-color: #f3f4f6 !important;
+}
+
+select option:hover {
+  background-color: #e5e7eb !important;
+}
+
+/* Ensure all input elements have black text */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="tel"],
+input[type="url"] {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+input::placeholder {
+  color: #6b7280 !important;
+}
+
+input:focus {
+  color: #000000 !important;
+}
+
+/* Ensure checkbox and radio inputs are properly styled */
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #3b82f6;
+}
